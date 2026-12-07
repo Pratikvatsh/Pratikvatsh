@@ -1,19 +1,70 @@
-# Hey, I'm Pratik Vatsh 👋
+# Hi, I'm Pratik Vatsh 👋
 
-I like building things people can try. My projects range from ordering lunch at a college canteen to figuring out which bin a piece of packaging belongs in.
+I build web apps and small machine learning tools, and I like making things someone can open and try in a few minutes. So far that ranges from a canteen ordering system to an image classifier that sorts recycling.
 
-## Take a look
+<img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express,mongodb,supabase,python,tensorflow,opencv,c,git,githubactions" alt="JavaScript, HTML, CSS, React, Node.js, Express, MongoDB, Supabase, Python, TensorFlow, OpenCV, C, Git and GitHub Actions" />
 
-| Project | Try this | Built with |
-| --- | --- | --- |
-| [**QuickBite**](https://github.com/Pratikvatsh/Quickbite) | Place a canteen order as a student, then switch to the owner's dashboard and mark it ready for pickup. | React · Express · MongoDB |
-| [**WasteIQ**](https://github.com/Pratikvatsh/WasteIQ) | Upload a photo and see how the classifier ranks six waste categories. | Python · TensorFlow · Streamlit |
-| [**DevOps Pipeline Puzzle**](https://github.com/Pratikvatsh/devops-pipeline-puzzle) | Put six pipeline stages in order, answer a quiz, and see where your score lands. | Node.js · Express · Supabase |
+## Featured projects
 
-[![Shuffled DevOps pipeline stages in the browser game](https://raw.githubusercontent.com/Pratikvatsh/devops-pipeline-puzzle/main/docs/pipeline-puzzle.png)](https://github.com/Pratikvatsh/devops-pipeline-puzzle)
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <a href="https://github.com/Pratikvatsh/Quickbite"><img src="assets/quickbite.jpg" alt="QuickBite student home screen with food categories and popular dishes" /></a>
+    </td>
+    <td valign="top">
 
-## From the lab
+### [QuickBite](https://github.com/Pratikvatsh/Quickbite)
 
-In 2024, I worked on two team projects that connected software to hardware. In our [Unity rocket project](https://github.com/Pratikvatsh/unity-rocket-digital-twin), takeoff in the simulation triggered a response in the physical model. Our [biometric attendance system](https://github.com/Pratikvatsh/biometric-attendance-system) explored recording attendance through biometric identification. Both links lead to retrospective project notes.
+Food ordering for college canteens. Students order ahead and track their food, and the canteen owner works through a live order queue.
 
-For smaller examples, there's also a [three-round terminal game in C](https://github.com/Pratikvatsh/rock-paper-scissors-c) and my [first HTML and Git exercises](https://github.com/Pratikvatsh/git-basics-practice).
+- Student and owner roles, with every owner route checked on the server
+- 7 API tests in GitHub Actions, run against an in-memory MongoDB
+- React · Express · MongoDB · JWT
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Pratikvatsh/WasteIQ"><img src="assets/wasteiq.jpg" alt="WasteIQ app classifying a photo of a glass bottle" /></a>
+    </td>
+    <td valign="top">
+
+### [WasteIQ](https://github.com/Pratikvatsh/WasteIQ)
+
+An image classifier that sorts photos of waste into six materials and suggests how to dispose of each one.
+
+- 86.5% accuracy on 1,998 held-out images, with a per-class report and confusion matrix
+- MobileNetV2 transfer learning, served through a Streamlit app
+- Python · TensorFlow · OpenCV · Streamlit
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Pratikvatsh/devops-pipeline-puzzle"><img src="assets/devops-pipeline-puzzle.jpg" alt="DevOps Pipeline Puzzle with shuffled pipeline stage cards" /></a>
+    </td>
+    <td valign="top">
+
+### [DevOps Pipeline Puzzle](https://github.com/Pratikvatsh/devops-pipeline-puzzle)
+
+A five-minute browser game that teaches the stages of a DevOps pipeline, followed by a quiz and a live leaderboard.
+
+- The server checks every answer and keeps the score, so players can't edit it in the browser
+- One-click deploy to Render, with Supabase for a leaderboard that lasts
+- Node.js · Express · Supabase
+
+</td>
+  </tr>
+</table>
+
+## Smaller projects
+
+- [Rock Paper Scissors in C](https://github.com/Pratikvatsh/rock-paper-scissors-c): a three-round terminal game with input checks and shell tests.
+- [Git Basics Practice](https://github.com/Pratikvatsh/git-basics-practice): early Git and HTML exercises.
+
+## Team projects from 2024
+
+- [Unity Rocket Digital Twin](https://github.com/Pratikvatsh/unity-rocket-digital-twin): a rocket launch in a Unity simulation triggered a response in a physical rocket model.
+- [Biometric Attendance System](https://github.com/Pratikvatsh/biometric-attendance-system): attendance recorded through biometric identification.
+
+These two repositories only hold short write-ups.
