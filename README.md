@@ -17,7 +17,7 @@ I build web apps and small machine learning tools, and I like making things some
 
 An image classifier that sorts photos of waste into six materials and suggests how to dispose of each one.
 
-- 86.5% accuracy on 1,998 held-out images, with a per-class report and confusion matrix
+- Trained on 7,992 of 9,990 labelled images, with 86.5% accuracy on the 1,998 test images it never saw
 - MobileNetV2 transfer learning, served through a Streamlit app
 - Python · TensorFlow · OpenCV · Streamlit
 
