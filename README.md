@@ -9,22 +9,6 @@ I build web apps and small machine learning tools, and I like making things some
 <table>
   <tr>
     <td width="42%" valign="top">
-      <a href="https://github.com/Pratikvatsh/Quickbite"><img src="assets/quickbite.jpg" alt="QuickBite student home screen with food categories and popular dishes" /></a>
-    </td>
-    <td valign="top">
-
-### [QuickBite](https://github.com/Pratikvatsh/Quickbite)
-
-Food ordering for college canteens. Students order ahead and track their food, and the canteen owner works through a live order queue.
-
-- Student and owner roles, with every owner route checked on the server
-- 7 API tests in GitHub Actions, run against an in-memory MongoDB
-- React · Express · MongoDB · JWT
-
-</td>
-  </tr>
-  <tr>
-    <td valign="top">
       <a href="https://github.com/Pratikvatsh/WasteIQ"><img src="assets/wasteiq.jpg" alt="WasteIQ app classifying a photo of a glass bottle" /></a>
     </td>
     <td valign="top">
@@ -36,6 +20,22 @@ An image classifier that sorts photos of waste into six materials and suggests h
 - 86.5% accuracy on 1,998 held-out images, with a per-class report and confusion matrix
 - MobileNetV2 transfer learning, served through a Streamlit app
 - Python · TensorFlow · OpenCV · Streamlit
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Pratikvatsh/Quickbite"><img src="assets/quickbite.jpg" alt="QuickBite student home screen with food categories and popular dishes" /></a>
+    </td>
+    <td valign="top">
+
+### [QuickBite](https://github.com/Pratikvatsh/Quickbite)
+
+Food ordering for college canteens. Students order ahead and track their food, and the canteen owner works through a live order queue.
+
+- Student and owner roles, with every owner route checked on the server
+- 7 API tests in GitHub Actions, run against an in-memory MongoDB
+- React · Express · MongoDB · JWT
 
 </td>
   </tr>
