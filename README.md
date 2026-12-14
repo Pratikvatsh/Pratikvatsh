@@ -9,6 +9,22 @@ I build web apps and small machine learning tools, and I like making things some
 <table>
   <tr>
     <td width="42%" valign="top">
+      <a href="https://github.com/Pratikvatsh/india-day-trader-skill"><img src="assets/india-day-trader.png" alt="India Day Trader banner with an opening-range breakdown on a candlestick chart" /></a>
+    </td>
+    <td valign="top">
+
+### [India Day Trader](https://github.com/Pratikvatsh/india-day-trader-skill)
+
+Claude skills for intraday trading on the NSE: scan the Nifty 500 for opening-range breakouts, plan the stop and target, and paper trade before risking money.
+
+- Backtested 778 rules on 30,729 stock-days of 5-minute bars, picked on older days and graded on days the pick never saw
+- Real Groww, Zerodha, Upstox, Angel One and Dhan charges, and it never places an order
+- Python · Claude Code skills · GitHub Actions
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://github.com/Pratikvatsh/WasteIQ"><img src="assets/wasteiq.jpg" alt="WasteIQ app classifying a photo of a glass bottle" /></a>
     </td>
     <td valign="top">
